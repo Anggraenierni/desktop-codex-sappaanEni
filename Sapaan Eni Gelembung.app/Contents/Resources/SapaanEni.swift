@@ -19,7 +19,8 @@ let encouragements: [Encouragement] = [
     Encouragement(hanzi: "你很勇敢！", zhuyin: "ㄋㄧˇ ㄏㄣˇ ㄩㄥˇ ㄍㄢˇ")
 ]
 
-let speechBubbleSize = NSSize(width: 144.32, height: 70.4)
+let speechBubbleScale: CGFloat = 1.1
+let speechBubbleSize = NSSize(width: 164 * speechBubbleScale, height: 70.4)
 
 func randomMessageIndex(count: Int, excluding previous: Int?) -> Int {
     precondition(count > 0)
@@ -93,7 +94,7 @@ final class SpeechBubbleView: NSView {
         }
         let totalWidth = max(0, widths.reduce(0, +) - gap)
         var x = (pointsLeft ? 18 : 8) + max(0, (138 - totalWidth) / 2)
-        let lineY: CGFloat = 30
+        let lineY = bounds.midY / speechBubbleScale - 10
         for (item, width) in zip(items, widths) {
             let text = String(item.character) as NSString
             let characterWidth = text.size(withAttributes: hanziAttributes).width
@@ -123,7 +124,7 @@ final class SpeechBubbleView: NSView {
         super.draw(dirtyRect)
         NSGraphicsContext.saveGraphicsState()
         let scale = NSAffineTransform()
-        scale.scale(by: 0.88)
+        scale.scale(by: speechBubbleScale)
         scale.concat()
         defer { NSGraphicsContext.restoreGraphicsState() }
         let bubble = NSBezierPath()
@@ -146,6 +147,9 @@ final class SpeechBubbleView: NSView {
             mirror.scaleX(by: -1, yBy: 1)
             bubble.transform(using: mirror as AffineTransform)
         }
+        let verticalScale = NSAffineTransform()
+        verticalScale.scaleX(by: 1, yBy: bounds.height / (80 * speechBubbleScale))
+        bubble.transform(using: verticalScale as AffineTransform)
         NSColor(calibratedRed: 1, green: 0.97, blue: 0.91, alpha: 0.97).setFill()
         bubble.fill()
         NSColor(calibratedRed: 0.78, green: 0.66, blue: 0.70, alpha: 0.85).setStroke()

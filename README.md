@@ -10,12 +10,12 @@ Sapaan Eni adalah teman kecil di desktop macOS yang menemani harimu. Karakter in
 
 - Karakter bergerak secara otomatis dan menampilkan berbagai suasana hati serta animasi.
 - Klik karakter untuk menyalakan lentera dan menampilkan pesan, atau seret ke posisi yang kamu inginkan.
-- Balon percakapan muncul secara berkala dengan pesan berbahasa Mandarin dan Zhuyin, seperti 「加油！」.
+- Balon percakapan muncul secara berkala dengan pesan seperti 「加油！」. Huruf Mandarin dan Zhuyin di sebelah kanannya diperbesar agar lebih mudah dibaca.
 - Gunakan menu **✦ Eni 💬** di bar menu untuk menyembunyikan atau menampilkan karakter, menampilkan pesan, menjeda atau melanjutkan gerakan, dan keluar dari aplikasi.
 
 ### Cara menggunakan
 
-Diperlukan macOS 11 atau lebih baru. Aplikasi yang tersedia di repositori ini dibuat untuk Intel (x86_64); Mac dengan Apple silicon memerlukan Rosetta 2.
+Diperlukan macOS 11 atau lebih baru. Aplikasi universal ini berjalan secara native di Mac berbasis Intel (x86_64) dan Apple silicon (arm64) tanpa memerlukan Rosetta 2.
 
 1. Unduh atau kloning repositori ini.
 2. Buka `Sapaan Eni Gelembung.app` di Finder.
@@ -39,12 +39,12 @@ Sapaan Eni 是一隻陪伴你工作的 macOS 桌面小夥伴。角色會在螢�
 
 - 角色自動移動，呈現不同的心情與動畫。
 - 點擊角色可點亮燈籠並顯示訊息，也可以拖曳角色到喜歡的位置。
-- 對話泡泡定時出現，顯示附注音的中文鼓勵語，例如「加油！」。
+- 對話泡泡定時出現，以較大的中文字和右側直排注音顯示鼓勵語。泡泡出現在角色左邊或右邊時，連「明天會更好！」也能完整顯示在同一行。
 - 使用選單列的 **✦ Eni 💬** 隱藏或顯示角色、顯示訊息、暫停或繼續動作，以及結束程式。
 
 ### 使用方式
 
-需要 macOS 11 或以上版本。目前提供的執行檔為 Intel（x86_64）版本；Apple 晶片 Mac 需要 Rosetta 2。
+需要 macOS 11 或以上版本。同一份通用版 App 可在 Intel（x86_64）與 Apple 晶片（arm64）的 Mac 上原生執行，無需安裝 Rosetta 2。
 
 1. 下載或複製本儲存庫。
 2. 在 Finder 中打開 `Sapaan Eni Gelembung.app`。
@@ -62,12 +62,12 @@ Sapaan Eni is a small macOS desktop companion. The character moves around your s
 
 - The character moves automatically and displays different moods and animations.
 - Click the character to light the lantern and show a message, or drag it to a new position.
-- Speech bubbles appear periodically with Chinese encouragement and Zhuyin, such as 「加油！」.
+- Speech bubbles appear periodically with messages such as 「加油！」. Larger Chinese characters and vertical Zhuyin to their right make the text easier to read.
 - Use **✦ Eni 💬** in the menu bar to show or hide the character, show a message, pause or resume movement, or quit the app.
 
 ### Getting started
 
-Requires macOS 11 or later. The included executable is built for Intel (x86_64); Macs with Apple silicon need Rosetta 2.
+Requires macOS 11 or later. The universal app runs natively on both Intel (x86_64) and Apple silicon (arm64) Macs without Rosetta 2.
 
 1. Download or clone this repository.
 2. Open `Sapaan Eni Gelembung.app` in Finder.
